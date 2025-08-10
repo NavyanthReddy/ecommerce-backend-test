@@ -1,1 +1,82 @@
-[{"id":"123245","title":"A Book","imageUrl":"https://www.publicdomainpictures.net/pictures/10000/velka/1-1210009435EGmE.jpg","description":"This is an awesome book!","price":"19"},{"id":"0.41607315815753076","title":"fasfd","imageUrl":"fdasfs","description":"fadsfads","price":"12"}]
+[
+  {
+    "id": "1",
+    "title": "Nike Running Shoes",
+    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500",
+    "description": "Comfortable running shoes with excellent cushioning and breathable mesh upper.",
+    "price": "129.99",
+    "category": "Apparel"
+  },
+  {
+    "id": "2",
+    "title": "Adidas T-Shirt",
+    "imageUrl": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500",
+    "description": "Premium cotton t-shirt with classic Adidas logo, perfect for everyday wear.",
+    "price": "29.99",
+    "category": "Apparel"
+  },
+  {
+    "id": "3",
+    "title": "MacBook Pro 13-inch",
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=500",
+    "description": "Powerful laptop with M2 chip, perfect for professionals and creatives.",
+    "price": "1299.99",
+    "category": "Electronics"
+  },
+  {
+    "id": "4",
+    "title": "iPhone 15 Pro",
+    "imageUrl": "https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=500",
+    "description": "Latest iPhone with advanced camera system and titanium design.",
+    "price": "999.99",
+    "category": "Electronics"
+  },
+  {
+    "id": "5",
+    "title": "Wireless Headphones",
+    "imageUrl": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500",
+    "description": "High-quality wireless headphones with noise cancellation technology.",
+    "price": "199.99",
+    "category": "Electronics"
+  },
+  {
+    "id": "6",
+    "title": "Denim Jeans",
+    "imageUrl": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=500",
+    "description": "Classic blue denim jeans with perfect fit and durability.",
+    "price": "79.99",
+    "category": "Apparel"
+  },
+  {
+    "id": "7",
+    "title": "Coffee Maker",
+    "imageUrl": "https://images.unsplash.com/photo-1517668808822-9ebb02f2a0e6?w=500",
+    "description": "Automatic coffee maker with programmable settings and thermal carafe.",
+    "price": "89.99",
+    "category": "Home & Kitchen"
+  },
+  {
+    "id": "8",
+    "title": "Yoga Mat",
+    "imageUrl": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=500",
+    "description": "Non-slip yoga mat made from eco-friendly materials, perfect for home workouts.",
+    "price": "39.99",
+    "category": "Sports"
+  },
+  {
+    "id": "1754842602775.8735",
+    "title": "Test Product",
+    "imageUrl": "https://example.com/image.jpg",
+    "description": "A test product",
+    "price": "99.99",
+    "category": "Electronics"
+  },
+  {
+    "id": "1754842762430.378",
+    "title": "Gaming Laptop",
+    "imageUrl": "https://example.com/gaming-laptop.jpg",
+    "description": "High-performance gaming laptop with RTX graphics",
+    "price": "1499.99",
+    "category": "Electronics"
+  }
+]

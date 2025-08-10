@@ -1,35 +1,46 @@
-## Run Locally
+# E-commerce Product API - Back-End Developer Test
 
-Clone the project
+## Quick Setup
 
-```bash
-  git clone https://dredsoftlabs-admin@bitbucket.org/dredsoftlabs/ecommerce.git
-```
+1. **Install dependencies:**
+   ```bash
+   npm install --legacy-peer-deps
+   ```
 
-Go to the project directory
+2. **Start the server:**
+   ```bash
+   npm run server
+   ```
 
-```bash
-  cd eCommerce
-```
+3. **Test the API:**
+   ```bash
+   # Get all products
+   curl -X GET http://localhost:4001/api/test/products
+   
+   # Get product by ID
+   curl -X GET http://localhost:4001/api/test/products/1
+   
+   # Filter by category
+   curl -X GET "http://localhost:4001/api/test/products?category=Apparel"
+   
+   # Create new product
+   curl -X POST "http://localhost:4001/api/test/products" \
+     -H "Content-Type: application/json" \
+     -d '{"title":"Test Product","imageUrl":"https://example.com/image.jpg","description":"A test product","price":"99.99","category":"Electronics"}'
+   ```
 
-Install dependencies
+## Documentation
+- **API Documentation**: See `API_DOCUMENTATION.md`
+- **Test Summary**: See `TEST_SUMMARY.md`
 
-```bash
-  npm install
+## Tech Stack
+- Node.js
+- Express.js
+- JSON file storage
 
-  or 
-
-  npm install react-material-ui-carousel --save --legacy-peer-deps
-```
-
-Start the server
-
-```bash
-  npm start
-```
-
-The server should now be running. You can access the application by opening a web browser and entering the following URL:
-
-```bash
-  http://localhost:3000
-```
+## Features Implemented
+✅ All 4 required endpoints  
+✅ Data validation  
+✅ Error handling  
+✅ Category filtering  
+✅ RESTful API design

@@ -1,0 +1,402 @@
+[
+  {
+    "name": "Nike Air Max 270",
+    "description": "The Nike Air Max 270 delivers unrivaled, all-day comfort. The shoe's design draws inspiration from Air Max icons, showcasing Nike's greatest innovation with its large window and fresh array of colors.",
+    "highlights": [
+      "Breathable mesh upper",
+      "Nike's tallest Air unit yet",
+      "Foam midsole for lightweight cushioning",
+      "Rubber outsole for durable traction"
+    ],
+    "specifications": [
+      {
+        "title": "Material",
+        "description": "Mesh upper with synthetic overlays"
+      },
+      {
+        "title": "Sole",
+        "description": "Rubber outsole with Air Max unit"
+      },
+      {
+        "title": "Closure",
+        "description": "Lace-up closure"
+      }
+    ],
+    "price": 150,
+    "cuttedPrice": 180,
+    "images": [
+      {
+        "public_id": "products/nike_air_max_270_1",
+        "url": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500"
+      },
+      {
+        "public_id": "products/nike_air_max_270_2",
+        "url": "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=500"
+      }
+    ],
+    "brand": {
+      "name": "Nike",
+      "logo": {
+        "public_id": "brands/nike_logo",
+        "url": "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=200"
+      }
+    },
+    "category": "Apparel",
+    "stock": 50,
+    "warranty": 1,
+    "ratings": 4.5,
+    "numOfReviews": 128,
+    "reviews": [],
+    "user": "507f1f77bcf86cd799439011"
+  },
+  {
+    "name": "Adidas Ultraboost 21",
+    "description": "The adidas Ultraboost 21 features a responsive Boost midsole and a Primeknit+ upper that adapts to your foot for a personalized fit. The Continental™ Rubber outsole provides exceptional grip.",
+    "highlights": [
+      "Primeknit+ adaptive upper",
+      "Responsive Boost midsole",
+      "Continental™ Rubber outsole",
+      "Linear Energy Push system"
+    ],
+    "specifications": [
+      {
+        "title": "Material",
+        "description": "Primeknit+ upper with synthetic overlays"
+      },
+      {
+        "title": "Sole",
+        "description": "Boost midsole with Continental™ Rubber outsole"
+      },
+      {
+        "title": "Technology",
+        "description": "Linear Energy Push system"
+      }
+    ],
+    "price": 180,
+    "cuttedPrice": 220,
+    "images": [
+      {
+        "public_id": "products/adidas_ultraboost_21_1",
+        "url": "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=500"
+      },
+      {
+        "public_id": "products/adidas_ultraboost_21_2",
+        "url": "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=500"
+      }
+    ],
+    "brand": {
+      "name": "Adidas",
+      "logo": {
+        "public_id": "brands/adidas_logo",
+        "url": "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=200"
+      }
+    },
+    "category": "Apparel",
+    "stock": 35,
+    "warranty": 1,
+    "ratings": 4.7,
+    "numOfReviews": 95,
+    "reviews": [],
+    "user": "507f1f77bcf86cd799439011"
+  },
+  {
+    "name": "Apple iPhone 13 Pro",
+    "description": "The iPhone 13 Pro features a stunning 6.1-inch Super Retina XDR display with ProMotion technology, A15 Bionic chip, and a pro camera system with 3x optical zoom.",
+    "highlights": [
+      "6.1-inch Super Retina XDR display",
+      "A15 Bionic chip",
+      "Pro camera system with 3x optical zoom",
+      "5G capable"
+    ],
+    "specifications": [
+      {
+        "title": "Display",
+        "description": "6.1-inch Super Retina XDR with ProMotion"
+      },
+      {
+        "title": "Processor",
+        "description": "A15 Bionic chip with 6-core CPU"
+      },
+      {
+        "title": "Storage",
+        "description": "128GB, 256GB, 512GB, or 1TB"
+      }
+    ],
+    "price": 999,
+    "cuttedPrice": 1099,
+    "images": [
+      {
+        "public_id": "products/iphone_13_pro_1",
+        "url": "https://images.unsplash.com/photo-1632661674596-6799d8d29d8a?w=500"
+      },
+      {
+        "public_id": "products/iphone_13_pro_2",
+        "url": "https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=500"
+      }
+    ],
+    "brand": {
+      "name": "Apple",
+      "logo": {
+        "public_id": "brands/apple_logo",
+        "url": "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?w=200"
+      }
+    },
+    "category": "Electronics",
+    "stock": 25,
+    "warranty": 1,
+    "ratings": 4.8,
+    "numOfReviews": 342,
+    "reviews": [],
+    "user": "507f1f77bcf86cd799439011"
+  },
+  {
+    "name": "Samsung Galaxy S21",
+    "description": "The Samsung Galaxy S21 features a 6.2-inch Dynamic AMOLED 2X display, Snapdragon 888 processor, and a versatile triple camera system with 8K video recording.",
+    "highlights": [
+      "6.2-inch Dynamic AMOLED 2X display",
+      "Snapdragon 888 processor",
+      "Triple camera system",
+      "8K video recording"
+    ],
+    "specifications": [
+      {
+        "title": "Display",
+        "description": "6.2-inch Dynamic AMOLED 2X, 120Hz"
+      },
+      {
+        "title": "Processor",
+        "description": "Snapdragon 888 with 8GB RAM"
+      },
+      {
+        "title": "Camera",
+        "description": "64MP + 12MP + 12MP triple camera"
+      }
+    ],
+    "price": 799,
+    "cuttedPrice": 899,
+    "images": [
+      {
+        "public_id": "products/samsung_galaxy_s21_1",
+        "url": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=500"
+      },
+      {
+        "public_id": "products/samsung_galaxy_s21_2",
+        "url": "https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=500"
+      }
+    ],
+    "brand": {
+      "name": "Samsung",
+      "logo": {
+        "public_id": "brands/samsung_logo",
+        "url": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=200"
+      }
+    },
+    "category": "Electronics",
+    "stock": 30,
+    "warranty": 1,
+    "ratings": 4.6,
+    "numOfReviews": 187,
+    "reviews": [],
+    "user": "507f1f77bcf86cd799439011"
+  },
+  {
+    "name": "Levi's 501 Original Jeans",
+    "description": "The iconic Levi's 501 Original Jeans feature a straight leg fit and button fly closure. Made from premium denim with the perfect amount of stretch for all-day comfort.",
+    "highlights": [
+      "Straight leg fit",
+      "Button fly closure",
+      "Premium denim material",
+      "Iconic 501 design"
+    ],
+    "specifications": [
+      {
+        "title": "Material",
+        "description": "98% Cotton, 2% Elastane"
+      },
+      {
+        "title": "Fit",
+        "description": "Straight leg with regular rise"
+      },
+      {
+        "title": "Closure",
+        "description": "Button fly with zip"
+      }
+    ],
+    "price": 89,
+    "cuttedPrice": 110,
+    "images": [
+      {
+        "public_id": "products/levis_501_1",
+        "url": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=500"
+      },
+      {
+        "public_id": "products/levis_501_2",
+        "url": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=500"
+      }
+    ],
+    "brand": {
+      "name": "Levi's",
+      "logo": {
+        "public_id": "brands/levis_logo",
+        "url": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=200"
+      }
+    },
+    "category": "Apparel",
+    "stock": 75,
+    "warranty": 0,
+    "ratings": 4.4,
+    "numOfReviews": 256,
+    "reviews": [],
+    "user": "507f1f77bcf86cd799439011"
+  },
+  {
+    "name": "MacBook Pro 14-inch",
+    "description": "The MacBook Pro 14-inch features the M1 Pro chip, Liquid Retina XDR display, and up to 32GB unified memory. Perfect for professionals who demand the best performance.",
+    "highlights": [
+      "M1 Pro chip with 8-core CPU",
+      "14-inch Liquid Retina XDR display",
+      "Up to 32GB unified memory",
+      "Up to 2TB SSD storage"
+    ],
+    "specifications": [
+      {
+        "title": "Processor",
+        "description": "M1 Pro chip with 8-core CPU and 14-core GPU"
+      },
+      {
+        "title": "Display",
+        "description": "14-inch Liquid Retina XDR display"
+      },
+      {
+        "title": "Memory",
+        "description": "16GB or 32GB unified memory"
+      }
+    ],
+    "price": 1999,
+    "cuttedPrice": 2199,
+    "images": [
+      {
+        "public_id": "products/macbook_pro_14_1",
+        "url": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=500"
+      },
+      {
+        "public_id": "products/macbook_pro_14_2",
+        "url": "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?w=500"
+      }
+    ],
+    "brand": {
+      "name": "Apple",
+      "logo": {
+        "public_id": "brands/apple_logo",
+        "url": "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?w=200"
+      }
+    },
+    "category": "Electronics",
+    "stock": 15,
+    "warranty": 1,
+    "ratings": 4.9,
+    "numOfReviews": 89,
+    "reviews": [],
+    "user": "507f1f77bcf86cd799439011"
+  },
+  {
+    "name": "Nike Dri-FIT Training T-Shirt",
+    "description": "The Nike Dri-FIT Training T-Shirt is made with sweat-wicking fabric that helps keep you dry and comfortable during your workout. Features a relaxed fit for unrestricted movement.",
+    "highlights": [
+      "Dri-FIT sweat-wicking technology",
+      "Relaxed fit for comfort",
+      "Breathable fabric",
+      "Quick-drying material"
+    ],
+    "specifications": [
+      {
+        "title": "Material",
+        "description": "100% Polyester with Dri-FIT technology"
+      },
+      {
+        "title": "Fit",
+        "description": "Relaxed fit for unrestricted movement"
+      },
+      {
+        "title": "Care",
+        "description": "Machine washable"
+      }
+    ],
+    "price": 35,
+    "cuttedPrice": 45,
+    "images": [
+      {
+        "public_id": "products/nike_drifit_tshirt_1",
+        "url": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500"
+      },
+      {
+        "public_id": "products/nike_drifit_tshirt_2",
+        "url": "https://images.unsplash.com/photo-1503341504253-dff4815485f1?w=500"
+      }
+    ],
+    "brand": {
+      "name": "Nike",
+      "logo": {
+        "public_id": "brands/nike_logo",
+        "url": "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=200"
+      }
+    },
+    "category": "Apparel",
+    "stock": 120,
+    "warranty": 0,
+    "ratings": 4.3,
+    "numOfReviews": 67,
+    "reviews": [],
+    "user": "507f1f77bcf86cd799439011"
+  },
+  {
+    "name": "Sony WH-1000XM4 Headphones",
+    "description": "The Sony WH-1000XM4 wireless noise-canceling headphones deliver exceptional sound quality and industry-leading noise cancellation. Features 30-hour battery life and quick charge.",
+    "highlights": [
+      "Industry-leading noise cancellation",
+      "30-hour battery life",
+      "Quick charge (10 min = 5 hours)",
+      "Touch controls"
+    ],
+    "specifications": [
+      {
+        "title": "Driver",
+        "description": "40mm dynamic drivers"
+      },
+      {
+        "title": "Battery",
+        "description": "Up to 30 hours with noise cancellation"
+      },
+      {
+        "title": "Connectivity",
+        "description": "Bluetooth 5.0 with NFC"
+      }
+    ],
+    "price": 349,
+    "cuttedPrice": 399,
+    "images": [
+      {
+        "public_id": "products/sony_wh1000xm4_1",
+        "url": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500"
+      },
+      {
+        "public_id": "products/sony_wh1000xm4_2",
+        "url": "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=500"
+      }
+    ],
+    "brand": {
+      "name": "Sony",
+      "logo": {
+        "public_id": "brands/sony_logo",
+        "url": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=200"
+      }
+    },
+    "category": "Electronics",
+    "stock": 40,
+    "warranty": 1,
+    "ratings": 4.7,
+    "numOfReviews": 203,
+    "reviews": [],
+    "user": "507f1f77bcf86cd799439011"
+  }
+]
